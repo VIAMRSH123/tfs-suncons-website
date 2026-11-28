@@ -52,7 +52,7 @@ value work available: it turns a one-off manual pass into something that holds.
 - [x] **A4 — No horizontal overflow** at 320 / 375 / 768 / 1024 / 1280 / 1920, asserted as
       `scrollWidth <= clientWidth` on `<html>`. Handover §4 verified these widths manually; the
       project's own web testing rules require the same set.
-- [ ] **A5 — Enquiry API contract.** Four cases, all recorded as verified in §4 and all cheap to
+- [x] **A5 — Enquiry API contract.** Four cases, all recorded as verified in §4 and all cheap to
       pin down: valid + webhook configured → 200 and the payload delivered; valid + nothing
       configured → 503 `not_configured`; invalid input → 422 with per-field errors; honeypot
       filled → silent 200 with **nothing delivered**. Stub the webhook receiver locally.
@@ -149,3 +149,4 @@ commit as the work, so the sha isn't known yet — leave it out.
 2026-10-29 — A2 — test: assert every legacy WordPress redirect is a 308 to a live page
 2026-11-08 — A3 — test: crawl internal links from / and require every sitemap page be reachable
 2026-11-18 — A4 — test: assert no horizontal overflow at the six required widths
+2026-11-28 — A5 — test: pin the enquiry API contract (200 delivered, 503, 422, honeypot)
