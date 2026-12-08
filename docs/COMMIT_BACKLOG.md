@@ -56,7 +56,7 @@ value work available: it turns a one-off manual pass into something that holds.
       pin down: valid + webhook configured → 200 and the payload delivered; valid + nothing
       configured → 503 `not_configured`; invalid input → 422 with per-field errors; honeypot
       filled → silent 200 with **nothing delivered**. Stub the webhook receiver locally.
-- [ ] **A6 — Content survives without JavaScript.** §4 claims all copy is in the server HTML and a
+- [x] **A6 — Content survives without JavaScript.** §4 claims all copy is in the server HTML and a
       `<noscript>` rule disables the reveal system. Assert with JS disabled that the hero
       headline, every product name and the contact details are present and visible.
 - [ ] **A7 — Reduced motion.** §5 says this was *never observed* because the environment could not
@@ -150,3 +150,4 @@ commit as the work, so the sha isn't known yet — leave it out.
 2026-11-08 — A3 — test: crawl internal links from / and require every sitemap page be reachable
 2026-11-18 — A4 — test: assert no horizontal overflow at the six required widths
 2026-11-28 — A5 — test: pin the enquiry API contract (200 delivered, 503, 422, honeypot)
+2026-12-08 — A6 — test: assert hero, products and contact details render with JavaScript disabled
